@@ -1,0 +1,1 @@
+"class AgentService:\n    def __init__(self, model, api_key, base_url, clients):\n        self.model = model\n        self.api_key = api_key\n        self.base_url = base_url\n        self.clients = clients\n" 
